@@ -209,6 +209,10 @@
     "peppa": {
       "name": "小猪佩奇",
       "description": "小猪佩奇卡通配色"
+    },
+    "dream-magic": {
+      "name": "梦幻魔法",
+      "description": "灵感来自卡通片 Summer Camp Island"
     }
   }
 }
